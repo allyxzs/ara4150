@@ -1,0 +1,10 @@
+name: ara4150
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Vaccination & Deworming Planner — Local planner for vaccination & deworming with routine, tasks, deadlines and on-device reminders (ARA 4150, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4150:
+    main: src/main.cr
